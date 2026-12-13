@@ -154,7 +154,7 @@ def keep_alive():
 # ================================
 # CONFIGURATION
 # ================================
-TOKEN = "8795028783:AAFLuZg1I9DTH1DKZGhPwtcUMiKDLhFApSQ"
+TOKEN = "8928162891:AAGENqH15gmkAGOAmh0lo5z8h0YZGl3JsCM"
 OWNER_ID = 8535388961
 ADMIN_ID = 8535388961
 YOUR_USERNAME = '@Dragon_X_1'
